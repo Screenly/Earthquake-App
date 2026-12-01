@@ -29,11 +29,11 @@
     "@screenly/edge-apps": "^26.8.0",
     "offline-geocode-city": "^1.0.2",
     "typescript": "^6.0.3",
-    "prettier": "^3.9.10",
-    "@types/node": "^26.6.6",
-    "npm-run-all2": "^9.0.4",
-    "@playwright/test": "^1.65.0",
-    "playwright": "^1.65.0"
+    "prettier": "^3.10.1",
+    "@types/node": "^26.6.11",
+    "npm-run-all2": "^9.1.0",
+    "@playwright/test": "^1.65.1",
+    "playwright": "^1.65.1"
   },
   "author": "Will Cornforth"
 }
